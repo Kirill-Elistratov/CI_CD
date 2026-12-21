@@ -1,0 +1,10 @@
+# Результаты сборки
+bin/
+obj/
+*.user
+*.suo
+
+# Файлы IDE
+.vs/
+.vscode/
+.idea/
