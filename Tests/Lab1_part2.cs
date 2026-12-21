@@ -1,4 +1,4 @@
-using Lab1;
+﻿using Lab1;
 
 using Lab1testirovanie;
 using NUnit.Framework;
@@ -160,22 +160,22 @@ namespace Lab1testirovanie.Tests
         [Test]
         public void Prost_LessThanTwo_ReturnsFalse()
         {
-            // 原文如此：这里写的是 Tasks.Pro(...)，疑似应为 Tasks.Prost(...)
-            Assert.That(Tasks.Pro(0), Is.False);
-            Assert.That(Tasks.Pro(1), Is.False);
-            Assert.That(Tasks.Pro(-5), Is.False);
+            // еЋџж–‡е¦‚ж­¤пјљиї™й‡Ње†™зљ„жЇ Tasks.Prost(...)пјЊз–‘дјјеє”дёє Tasks.Prost(...)
+            Assert.That(Tasks.Prost(0), Is.False);
+            Assert.That(Tasks.Prost(1), Is.False);
+            Assert.That(Tasks.Prost(-5), Is.False);
         }
 
         [Test]
         public void Prost_Two_ReturnsTrue()
         {
-            Assert.That(Tasks.Pro(2), Is.True);
+            Assert.That(Tasks.Prost(2), Is.True);
         }
 
         [Test]
         public void Prost_Four_ReturnsFalse()
         {
-            Assert.That(Tasks.Pro(4), Is.False);
+            Assert.That(Tasks.Prost(4), Is.False);
         }
 
         [Test]

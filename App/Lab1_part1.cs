@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 
 namespace Lab1
 {
@@ -16,7 +16,7 @@ namespace Lab1
         {
             if (mas == null)
             {
-                throw new ArgumentNullException(nameof(mas), "Массив не может быть null!");
+                throw new ArgumentNullException(nameof(mas), "РњР°СЃСЃРёРІ РЅРµ РјРѕР¶РµС‚ Р±С‹С‚СЊ null!");
             }
             if (mas.Length <= 1)
             {
@@ -93,7 +93,7 @@ namespace Lab1
         {
             if (str == null || a == null)
             {
-                throw new ArgumentNullException("Аргументы не могут быть null");
+                throw new ArgumentException("РђСЂРіСѓРјРµРЅС‚С‹ РЅРµ РјРѕРіСѓС‚ Р±С‹С‚СЊ null");
             }
 
             return str.IndexOf(a);
