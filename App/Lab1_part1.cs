@@ -29,7 +29,7 @@ namespace Lab1
             {
                 for (int j = 0; j < res.Length - i - 1; j++)
                 {
-                    if (res[j] > res[j + 1])
+                    if (res[j] < res[j + 1])
                     {
                         int temp = res[j];
                         res[j] = res[j + 1];
